@@ -1,5 +1,5 @@
 package model;
 
-public enum BasvuruDurumu {
+public enum  BasvuruDurumu {
     ASIL ,YEDEK
 }
